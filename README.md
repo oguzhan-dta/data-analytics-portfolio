@@ -1,15 +1,16 @@
 # Data Analytics Portfolio
 
-Production, dispatch and workforce reporting by **Oğuzhan Şeker**.
+Operations, workforce and market analytics by **Oğuzhan Şeker**.
 
-Two independent case studies built with fictional companies and fully synthetic records. The work demonstrates reporting methods drawn from industrial operations and HR analytics. No employer or employee data is included; the case results are not real employment achievements.
+Three analytical projects: industrial operations and HR case studies use fictional companies and fully synthetic records; the 2026 gold/FX study uses public historical market observations. No employer or employee data is included. Synthetic case results are not real employment achievements.
 
-**[Open the complete visual portfolio · 12 pages](analytics-portfolio.pdf)**
+**[Operations + HR visual portfolio · 12 pages](analytics-portfolio.pdf)** · **[2026 gold / USD-TRY report · 16 pages](market-2026-report.pdf)**
 
 | Case study | Reporting focus | Explore |
 |---|---|---|
 | **Terralith Materials · Operations** | Crusher production and dispatch, plant performance, asphalt planning | [PDF](operations-report.pdf) · [SQL](operations-analysis.sql) · [Methods](operations-methodology.md) |
 | **Asteron Digital · HR Analytics** | Headcount, retention, recruitment, pay and workforce capacity | [PDF](hr-report.pdf) · [SQL](hr-analysis.sql) · [Methods](hr-methodology.md) |
+| **Türkiye 2026 · Gold & USD/TRY** | Q1–Q4 returns, FX decomposition, drawdowns, volatility and return correlations | [PDF](market-2026-report.pdf) · [SQL](market-2026-analysis.sql) · [Methods](market-2026-methodology.md) |
 
 ## Operations reporting
 
@@ -26,6 +27,16 @@ The model reconciles stock movements and internal transfers. Plan attainment use
 Headcount planning, turnover and retention cohorts, recruitment funnels, salary distributions, absence, overtime, performance and training. **420 opening employees + 168 hires − 94 exits = 494 closing employees.** Seven synthetic tables cover 2025.
 
 Daily headcount exposure supplies turnover denominators. Immature retention cohorts remain blank. Recruitment stage comparisons use a defined observation cohort; FTE and active days inform salary and capacity calculations.
+
+## Türkiye 2026 · Gold and USD/TRY
+
+![2026 quarterly gold and USD/TRY analysis](market-2026-preview.png)
+
+**Public market data · cutoff 11 December 2026 · Q4 incomplete.** A 16-page report with eight quarter-specific pages, return-contribution waterfalls, daily heatmaps, rolling volatility, drawdowns, a monthly pivot and a historical TL 100,000 comparison.
+
+From the 31 December 2025 baseline, USD/TRY rose **19.08%**, while the calculated gram-gold reference rose **2.86%**. Kitco gold fell **13.61% in USD**. The calculated gram reference combines Kitco New York gold closes with same-date TCMB selling rates; it is not a retail gold quote. Results are nominal and exclude costs, spreads and interest.
+
+**[Read the report](market-2026-report.pdf)** · [Paired daily CSV](market-2026-daily.csv) · [Python calculations](market-2026-analysis.py) · [SQL](market-2026-analysis.sql) · [Complete source archive](market-2026-source.zip) · [Definitions and sources](market-2026-methodology.md)
 
 ## Explore the implementation
 
